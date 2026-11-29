@@ -1,0 +1,9 @@
+---
+title: "pacenotch: GET /usage on 127.0.0.1, and a --json that carries every metric"
+date: 2026-11-28
+tags: [tool, project]
+---
+
+[pacenotch](https://github.com/carlok/pacenotch) can now be read by something other than a person: `pacenotch serve [--port N]` and a "Local JSON" setting (both off by default, port 47615) answer `GET /usage` with the report `--json` prints — 200, or 503 with `ok:false` when there is nothing to show — and a request never causes a fetch, since the answer is built from the last loaded result with pace, age and reset times computed when asked ([#9](https://github.com/carlok/pacenotch/pull/9), [92085cc](https://github.com/carlok/pacenotch/commit/92085cc)). The server listens on 127.0.0.1 only, refuses a Host header that does not name it (DNS rebinding) and any request carrying an Origin header, sends no CORS headers, allows only GET and HEAD, and never serves the token — any local user or process can read the usage data, which the README says plainly.
+
+`--json` itself prints one object, schema 1: per window used, left, pace, difference, status, reset, budget and projection, plus extra usage, weekly ahead, where the data came from and whether it is stale, and the raw response, with windows keyed by name, unknown values null, and the one-off view's exit codes. `--raw` keeps its stdout and exit code and now says on stderr when it is printing a stale cached copy, and the new `internal/report` package builds the object from the pace package's rows so the machine-readable view cannot drift from the screen ([ba40071](https://github.com/carlok/pacenotch/commit/ba40071)). CI grew a `govulncheck` run on Linux and moved its actions to the Node 24 releases, with `golang.org/x/net` at 0.62.0 and Fyne at 2.8.3 ([#8](https://github.com/carlok/pacenotch/pull/8), [#10](https://github.com/carlok/pacenotch/pull/10), [b9a8cb8](https://github.com/carlok/pacenotch/commit/b9a8cb8)).

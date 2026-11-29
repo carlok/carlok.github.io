@@ -1,0 +1,11 @@
+---
+title: "euclean: the selection rule written down before its first run, and the control verdict it then gave"
+date: 2026-11-28
+tags: [research, math]
+---
+
+[euclean](https://github.com/carlok/euclean)'s control work had settled availability and left selection open: does the scoring, once a concept is available, pick better than chance? `pipeline/ensemble/selection.py` now states the test and the rule in its docstring and was committed before its first run on a stored grid ([04d826c](https://github.com/carlok/euclean/commit/04d826c)). Inside each member, the ranked keys' availability across the grid is compared with random picks of the same size from the same pool, 10,000 seeded draws; a theory passes when one source has a positive excess and p < 0.025 in every replicate grid and it is the same source each time, ranking by support alone is reported beside it and does not decide, the incumbent is measured the same way, and the tests use synthetic grids only — with `nullmodel`'s pool mining moved into `mine_pools` so both modules mine exactly as the grid did.
+
+The verdict is that selection on the control does not beat chance. Quantified passed in base seed 0 and missed in seed 100, p 0.042 against the 0.025 bar, and premise-conjunction sat at chance in both; the incumbent, measured the same way, beats chance on quantified in all three seeds, so the per-key reading that its ranking is close to chance holds for premise-conjunction only. Wherever the scoring does beat chance, ranking by support alone gets about the same lift, and on premise-conjunction support alone gets the higher lift in every grid — reported, not deciding ([730cc6b](https://github.com/carlok/euclean/commit/730cc6b)).
+
+The summary now quotes both verdicts and the lift ranges from `runs/ensemble/controlverdict.json` in a generated block, so the prose carries no hand-typed numbers for them, and two stale claims were corrected: the bounded attempt recovers 14 of 40 statements with the backward prover rather than the 18 % that forward search alone gave, and the admissibility generator's cost ratio is set by the probe's fact ceiling, not by the theory, so the text says to time one grid member before planning from it ([ac3ca53](https://github.com/carlok/euclean/commit/ac3ca53)).
