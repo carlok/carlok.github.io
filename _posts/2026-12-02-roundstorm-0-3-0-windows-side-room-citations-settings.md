@@ -1,0 +1,11 @@
+---
+title: "roundstorm 0.3.0: a Windows installer built blind, a side room's result cited into its parent, and Settings and about"
+date: 2026-12-02
+tags: [tool, project]
+---
+
+[roundstorm 0.3.0](https://github.com/carlok/roundstorm/releases/tag/v0.3.0) ships three things that make a run easier to inspect and harder to break, and one nobody here could try: a Windows x64 NSIS installer written without Windows, from code reading, a cross-compile of the `cfg(windows)` paths and a workflow that installs it on GitHub's Windows runner, starts the daemon, requires a 401 from it within 60 seconds, asserts `ui connected (http://tauri.localhost)` and fails if any `node.exe` outlives the window ([#116](https://github.com/carlok/roundstorm/pull/116)). It is unsigned and experimental — the release says to install Node 22.16 or newer first, that the brain CLIs have not been run under it, and where the log lives.
+
+Inside the room, a side room's result card now offers *Cite into "<parent>"*: `rooms.parent_id` (migration 3) is set when a room is forked and backfilled from fork events, deleting a parent nulls the link, and the citation posts the result into the parent as your own message, headed with the side room's name, while being deliberately not a question — the default question and the start sheet both skip it ([#119](https://github.com/carlok/roundstorm/pull/119)). Fork seeds, the quoted context a side room is opened with, had been dropped from prompts by the same rule that keeps failure notices out; they are now recognised by their first line, kept and pinned against trimming, and DMs stop replaying their own failure notices as if an agent had written them ([#121](https://github.com/carlok/roundstorm/pull/121)).
+
+*Settings and about* in the palette reads `GET /api/about` and lists the data folder, storage, listen address, access token, turn deadline, history budget, embedder and saved-files folder, each row naming the variable that changes it and whether the value was set, left at its default, or set and rejected by the daemon — the token itself is never reported, only whether one is required — with a *Copy for a bug report* that produces the aligned text a Windows tester can paste ([#118](https://github.com/carlok/roundstorm/pull/118)).
