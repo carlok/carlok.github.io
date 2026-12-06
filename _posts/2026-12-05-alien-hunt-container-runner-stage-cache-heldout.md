@@ -1,0 +1,11 @@
+---
+title: "alien-hunt: a container runner that needs nothing installed, a stage cache that stops paying twice, and 12 held-out advisories for the pre-registered test"
+date: 2026-12-05
+tags: [research, tool]
+---
+
+[alien-hunt](https://github.com/carlok/alien-hunt) can now run without anything installed on the host: `container/Containerfile` is `python:3.12-slim` plus git and `podman-remote`, and `scripts/ah-container.sh` reaches the Podman machine through its own socket so the confirmation containers are siblings rather than children ([#14](https://github.com/carlok/alien-hunt/pull/14)). The repository is mounted at the same absolute path inside and out because the machine resolves every `-v`, SELinux needs `--security-opt label=disable` for the socket, and pytest's base temp dir moved under `local/tmp` since the machine cannot see `/tmp`; the full suite gives 380 passed under the runner.
+
+`--cache DIR` stores, content-addressed, the stages that are paid and seed-independent — the three plain reviews, the embeddings of their claims, the invariant filter and the coherence ratings — keyed by repo, full commit, tree hash, chat and embedding model, every config field that changes a prompt or reply, the alien-hunt version and a hash of the prompt code ([#15](https://github.com/carlok/alien-hunt/pull/15)). A hit is logged as 0 USD and reported as such in `REPORT.md` and `run.json`; off by default, never applied to hunts, and mechanism proposals still cost once per seed because they depend on the pairs drawn.
+
+Then the test the caching was bought for: [`cases/heldout-2026/`](https://github.com/carlok/alien-hunt/pull/16) holds 12 advisory cases from after Claude Sonnet 5.5's June 2026 training cut-off, with the manifest, the pool-ceiling JSON, the wheel and pool checks, the selection funnel and a README of counts at each step, drawn by a new `scripts/heldout_cases.py`. Three departures from the brief are recorded rather than smoothed over — the first fix commit must also postdate the cut-off, a fix touching 608 functions was dropped for a 10-function cap, and with earlier manifests unavailable only ids in `cases/*.toml` could be excluded. The [pre-registration](https://github.com/carlok/alien-hunt/commit/b560c6f) is drafted on a branch and not yet registered.
