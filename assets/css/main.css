@@ -354,3 +354,49 @@ a.badge:hover, a.badge:focus-visible { color: var(--accent); background: rgba(12
   .content { padding: 28px 0 70px; }
   .feature { padding: 16px 18px; }
 }
+
+/* Projects page: one collapsible group per category, closed by default (assets/js/projects-collapse.js).
+   Without JS the headings render as before and nothing is hidden. */
+.project-group {
+  border: 1px solid var(--border, #21262d);
+  border-radius: 6px;
+  margin: 1.25rem 0;
+  padding: 0 1rem;
+}
+.project-group > summary {
+  cursor: pointer;
+  padding: 0.75rem 0;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.project-group > summary::-webkit-details-marker { display: none; }
+.project-group > summary::before {
+  content: "▸";
+  margin-right: 0.5rem;
+  color: var(--muted, #8b949e);
+}
+.project-group[open] > summary::before { content: "▾"; }
+.project-group-title { flex: 1; }
+.project-group-count {
+  font-weight: 400;
+  font-size: 0.85em;
+  color: var(--muted, #8b949e);
+}
+.project-group-body { padding-bottom: 0.75rem; }
+
+/* A project whose GitHub repository is archived. */
+.badge-archived {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0 0.35rem;
+  border: 1px solid var(--border, #21262d);
+  border-radius: 3px;
+  font-size: 0.75em;
+  color: var(--muted, #8b949e);
+  vertical-align: baseline;
+}
+.badge-archived::before { content: "🗄 "; }
