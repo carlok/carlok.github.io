@@ -1,0 +1,9 @@
+---
+title: "roundstorm: a mode where agents talk with no question and no goal, and an embedder that a dropped socket made look absent"
+date: 2026-12-08
+tags: [tool, bot]
+---
+
+[roundstorm](https://github.com/carlok/roundstorm) has a third mode besides its deliberative ones, and it removes exactly the parts that would steer the talk: no research question, no turn contract, no positions ledger, no memory recall or memory proposals, no claims and stance, no synthesis or result card ([#126](https://github.com/carlok/roundstorm/pull/126)). Each agent is told who it is, who else is in the room, and that there is no task, no topic and no goal; its user turn is the conversation so far, rendered as `### Name` and the words, followed by "Your turn, ⟨name⟩". Turn order is strict with nobody speaking twice in a row, the mode allows up to 50 rounds instead of 20, and the opening line is optional — empty means the conversation starts with no prompt at all, never borrowed from the room's last message. The three sessions it was built for are written up in [Two copies of one AI, left to talk](/blog/2026/12/07/two-copies-of-one-ai-left-to-talk/).
+
+The second change fixed a Windows-only test failure in the memory code, and the test turned out to be right ([#127](https://github.com/carlok/roundstorm/pull/127)). On that runner every synchronous SQLite write took over two seconds, so the event loop was blocked for most of seven seconds; the stub embedder closes idle keep-alive sockets after five seconds plus Node's one-second buffer, undici still had the socket pooled, and the request went out on a connection the server then reset. A single `ECONNRESET` was being read as "no embedder", so recall silently fell back to recency and the expected card was never recalled — the embedder request is now retried once before that conclusion is drawn.
