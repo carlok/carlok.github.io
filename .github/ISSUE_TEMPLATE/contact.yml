@@ -1,0 +1,32 @@
+name: Contact
+description: Report a problem with the site, or ask about a post. Public by design.
+title: "[site] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This opens a public issue on the site's tracker rather than sending mail.
+        If the answer is worth other people reading, that is the point.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The URL of the page this is about.
+      placeholder: https://carlok.github.io/...
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong, or what you want to ask
+      description: Broken link, typo, wrong statement, missing context — as specific as you can.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version (optional)
+      description: Only relevant if the page renders or behaves wrongly.
+    validations:
+      required: false
