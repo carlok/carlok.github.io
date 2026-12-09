@@ -80,6 +80,7 @@ permalink: /projects/
 
 ## Visual and interactive systems
 
+- [interval-click](https://github.com/carlok/interval-click) — a loud click every 1 s to 15 min, for hours, with the screen off: native Android counting audio frames instead of milliseconds so the interval stays exact, a click synthesised in code, auto-stop counted in frames too, and the APK published from Releases under GPL-3.0-or-later.
 - [uncut](https://github.com/carlok/uncut) — recovers the edit of a finished video from its rushes: which rush each part came from, exact in/out points, speed changes, embedded subtitles placed in the source, CMX3600 EDL and OpenTimelineIO export, a rebuild from the rushes and a per-segment SSIM check.
 - [sunslide](https://github.com/carlok/sunslide) — 3D arcade puzzle on a tiny planet: Pac-Man-style bubble chasing over a 15-puzzle of sliding meadow islands, three.js + WebGL, day/night, bats, sinkholes and a planet that greens as you clear it, playable in the browser.
 - [deck-lovers](https://github.com/carlok/deck-lovers) — Markdown-to-HTML deck with live audience likes and projector sync.
