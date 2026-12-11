@@ -1,0 +1,11 @@
+---
+title: "guess-the-move: 2,361 positions, Maia-2 retired, and a board that now fits the screen"
+date: 2026-12-10
+tags: [games]
+---
+
+[guess-the-move](https://github.com/carlok/guess-the-move) grew its position set by 361, rated 1000 to 2200 and built from Lichess games of 1 November with the same engine, node budget and Maia-3 model, for 2,361 in all — the merge is done by a script that refuses a build whose numbers would not mean the same thing ([b5cc05f](https://github.com/carlok/guess-the-move/commit/b5cc05f)). The Maia-2 path is gone: Maia-3 has been the shipped model since November and the old backend was no longer run for real, so an api started with `GTM_API_MAIA=maia2` now stops with a message instead of serving without predictions ([7d12ec3](https://github.com/carlok/guess-the-move/commit/7d12ec3)).
+
+The level estimate counts the last 120 first-time guesses instead of 40 and spreads the posterior for what the model gets wrong — on players rated 1300–1800 the range is 340 wide instead of 430 with a typical error of 98 instead of 120, and a range that would pass 1700 is shown with no upper end because the model reads strong players low ([b0bfcf8](https://github.com/carlok/guess-the-move/commit/b0bfcf8)). The board now fits: on a 360×640 phone 55 px of it had been sitting under the Skip button and on a 1280×800 laptop it ended 22 px below the window, and the answer details lead the panel on a phone instead of following the controls, with the "why this position" chip allowed to wrap ([845ae34](https://github.com/carlok/guess-the-move/commit/845ae34), [05f966e](https://github.com/carlok/guess-the-move/commit/05f966e), [02d89e7](https://github.com/carlok/guess-the-move/commit/02d89e7)).
+
+The answer box had been a live region, so a screen reader announced its whole table and move list on top of the one-sentence summary that both code paths already announce; the accessibility check now fails on a finding of any level ([33a2d8b](https://github.com/carlok/guess-the-move/commit/33a2d8b)). Last, `PROMPT.md` is marked as the historical brief — no section renumbered — and the Lichess move links of ten games were checked through the export API ([52de9ac](https://github.com/carlok/guess-the-move/commit/52de9ac)).
