@@ -31,6 +31,7 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [moebius-symmetry-curves-lean](https://github.com/carlok/moebius-symmetry-curves-lean) — which finite groups are the full symmetry group of a real curve of bidegree (n,n) on the quadric ellipsoid, and how large that group can be: a draft note with containerised certificates and dimension counts, and a Lean 4 formalization that proves the 4n bound, the sharpness family and the counting theorem milestone by milestone.
 - [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number.
 - [curve-symmetry-lean](https://github.com/carlok/curve-symmetry-lean) — the note *Sharp symmetry bounds for real algebraic curves* (PDF and TeX) with a Lean 4 port that checks every theorem, lemma and remark of it: an irreducible, non-circular real plane curve of degree d has at most max(d, 2d−4) rotations and at most 2d Euclidean symmetries, both sharp in every degree, plus the d ≥ 5 classification of the extremal family and its exact ambient Möbius groups.
 - [six-exponentials-lean](https://github.com/carlok/six-exponentials-lean) — the six exponentials theorem of Lang and Ramachandra in Lean 4, extracted from diaz-modulus-lean as a self-contained submission and registered with Palomar as PALOMAR-2026-11-22-000020.
@@ -104,6 +105,7 @@ permalink: /projects/
 
 ## Agents, automation, and review workflows
 
+- [lean-proof-guard](https://github.com/carlok/lean-proof-guard) — the checks a project needs when its Lean proofs are written by agents nobody reads line by line: a per-file gate that compares a proof against a frozen statement, and a whole-library environment audit, comparator run and clean kernel replay from one toml and one reusable workflow.
 - [alien-hunt](https://github.com/carlok/alien-hunt) — samples the defects a plain LLM review of a repository does not report, adapting The Alien Space of Science to code: candidates from the library's own sources, sinks and invariants, ranked by a model's coherence rating and by embedding distance from what the reviews already said, confirmed only when a reproducer imports the library, calls the function and exits 0 inside a sandbox.
 - [roundstorm](https://github.com/carlok/roundstorm) — local-first app where persistent, heterogeneous AI researchers deliberate for a set number of rounds on a hard question; macOS, Linux and Windows.
 - [topshift-trend](https://github.com/carlok/topshift-trend) — Telegram bot that watches new entries in GitHub monthly trending repositories.
