@@ -18,9 +18,11 @@ In fairness to me, they forgot to mention a few immediate consequences. I looked
 
 None of this is deep once Schanuel is granted, and specialists have known for decades that the conjecture has consequences like these. What is mine is the luck, and a margin of minutes.
 
-I'm compiling their proof on my laptop, in a container without network. As I write, 5,922 of its 5,985 files have compiled, with no errors and no `sorry`. The files left are the heavy ones: one of them needs more than 30 GB of memory on its own, so the laptop got more swap and the end will take a while. I'll update this post when it's done. Even then, a Lean check is not a review, and mathematicians still have to read the paper.
+**Update, 13 December, afternoon: it compiles.** The laptop built 5,922 of the files, in a container without network, with no errors and no `sorry`. The last 62 went to a rented server with 256 GB of memory, because one 105-line file needed 177 GB on its own. All of them build, from the same commit and the same Mathlib as OpenAI's. Then a short file imports their theorem and my `diaz_of_schanuel`, and states Diaz's conjecture with nothing assumed. Lean accepts it, and it depends only on the three standard axioms. So in Lean, Diaz's conjecture is now a theorem. What we checked, and how, is on [After Schanuel](https://github.com/carlok/diaz-modulus-lean/blob/master/docs/after-schanuel.md).
 
-While the build runs, the agents and I looked at what Schanuel says about iterating the exponential. [This page](https://github.com/carlok/diaz-modulus-lean/blob/master/docs/schanuel-consequences.md) has the list, again in Lean and again with the conjecture as a hypothesis:
+A Lean check is still not a review, and mathematicians still have to read the paper.
+
+While the build ran, the agents and I looked at what Schanuel says about iterating the exponential. [This page](https://github.com/carlok/diaz-modulus-lean/blob/master/docs/schanuel-consequences.md) has the list, again in Lean and again with the conjecture as a hypothesis:
 
 - e, e^e, e^(e^e), … are algebraically independent, and so is the tower above any algebraic x ≠ 0. This one is known: it is Corollary 4 of [arXiv:0804.3550](https://arxiv.org/abs/0804.3550).
 - For any complex x whose orbit under exp has no linear relation over ℚ, the orbit has infinite transcendence degree.
@@ -29,6 +31,6 @@ While the build runs, the agents and I looked at what Schanuel says about iterat
 
 These are routine once Schanuel is granted, and I didn't find the general forms in the 25 papers and notes we read, which is not the same as nobody having written them down.
 
-The other results are still true. The classical theorems keep their own proofs, and three of them are in the Palomar registry: [six exponentials](https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000020&version=1), [four exponentials in transcendence degree one](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000054&version=1) and [Baker's theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000041&version=1). Some of the others, if this holds, describe with great precision numbers that do not exist.
+The other results are still true. The classical theorems keep their own proofs, and three of them are in the Palomar registry: [six exponentials](https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000020&version=1), [four exponentials in transcendence degree one](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000054&version=1) and [Baker's theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-04-000041&version=1). Some of the others now describe, with great precision, numbers that do not exist.
 
 Thank you to Michel Waldschmidt, whose books taught me the problem.
