@@ -31,6 +31,7 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [arxiv-snapshot](https://github.com/carlok/arxiv-snapshot) — rolling 21-day snapshot of arXiv metadata for math and cs as one gzipped JSONL file plus a manifest with the entry count, the id range, the sets covered and the SHA-256 of the data file.
 - [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number.
 - [six-exponentials-lean](https://github.com/carlok/six-exponentials-lean) — the six exponentials theorem of Lang and Ramachandra in Lean 4, extracted from diaz-modulus-lean as a self-contained submission and registered with Palomar as PALOMAR-2026-11-22-000020.
 - [moebius-symmetry-curves-lean](https://github.com/carlok/moebius-symmetry-curves-lean) — which finite groups are the full symmetry group of a real curve of bidegree (n,n) on the quadric ellipsoid, and how large that group can be: a draft note with containerised certificates and dimension counts, and a Lean 4 formalization that proves the 4n bound, the sharpness family and the counting theorem milestone by milestone.
