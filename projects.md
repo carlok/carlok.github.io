@@ -31,13 +31,13 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [arxiv-snapshot](https://github.com/carlok/arxiv-snapshot) — rolling 21-day snapshot of arXiv metadata for math and cs as one gzipped JSONL file plus a manifest with the entry count, the id range, the sets covered and the SHA-256 of the data file.
 - [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp) — OpenAI's strong four exponentials proof (openai/math 0a7d702) ported to Lean/Mathlib v4.36.0, with the one-file bridge that turns it into a proof of Diaz's modulus conjecture on the standard axioms, and the kernel verdicts for the full export.
 - [etp-conjunctions](https://github.com/carlok/etp-conjunctions) — census of what pairs of ETP laws imply together on magmas of order at most 4: law vectors from a 4.3-billion-table GPU sweep, 4.4 million strongest guesses, prover results, countermodels and the open cases.
-- [arxiv-snapshot](https://github.com/carlok/arxiv-snapshot) — rolling 21-day snapshot of arXiv metadata for math and cs as one gzipped JSONL file plus a manifest with the entry count, the id range, the sets covered and the SHA-256 of the data file.
+- [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number.
 - [duet](https://github.com/carlok/duet) — open-ended search over small theories in two binary operations for synergy: laws a theory implies but no single law of it does, every claim checked by finite-model search and theorem provers, with a funnel that separates rediscovery from novelty.
 - [moebius-symmetry-curves-lean](https://github.com/carlok/moebius-symmetry-curves-lean) — which finite groups are the full symmetry group of a real curve of bidegree (n,n) on the quadric ellipsoid, and how large that group can be: a draft note with containerised certificates and dimension counts, and a Lean 4 formalization that proves the 4n bound, the sharpness family and the counting theorem milestone by milestone.
 - [curve-symmetry-lean](https://github.com/carlok/curve-symmetry-lean) — the note *Sharp symmetry bounds for real algebraic curves* (PDF and TeX) with a Lean 4 port that checks every theorem, lemma and remark of it: an irreducible, non-circular real plane curve of degree d has at most max(d, 2d−4) rotations and at most 2d Euclidean symmetries, both sharp in every degree, plus the d ≥ 5 classification of the extremal family and its exact ambient Möbius groups.
-- [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number.
 - [six-exponentials-lean](https://github.com/carlok/six-exponentials-lean) — the six exponentials theorem of Lang and Ramachandra in Lean 4, extracted from diaz-modulus-lean as a self-contained submission and registered with Palomar as PALOMAR-2026-11-22-000020.
 - [baker-linear-forms-lean](https://github.com/carlok/baker-linear-forms-lean) — Baker's theorem on linear forms in logarithms (1966) in Lean 4, in its qualitative form with a constant term and no lower bound: thirty-five modules extracted from diaz-modulus-lean, proved by the Bertrand–Masser route through the Schneider–Lang criterion, prepared as a Palomar submission.
 - [magma-1518-obstruction-lean](https://github.com/carlok/magma-1518-obstruction-lean) — Lean 4 on ETP law 1518: one-generated (1518+3862)-magmas are trivial or the Z/3 shift, and constant-coefficient magma cohomology cannot refute 1518 ⇒ 47/614/817/3862.
@@ -72,6 +72,12 @@ permalink: /projects/
 - [unused-assumptions](https://github.com/carlok/unused-assumptions) — Mathlib theorems whose stated typeclass setting is stronger than their proof needs; machine-found one-binder weakenings, each re-verified by the compiler at a pinned Mathlib revision.
 - [lean-corpus-density](https://github.com/carlok/lean-corpus-density) — dependency density in Lean 4 corpora, human and machine-generated, with evidence that machine mathematics accumulates. Reproducible from file headers.
 - [modular-zeta3-acceleration](https://github.com/carlok/modular-zeta3-acceleration) — SageMath pipeline for Apéry-type zeta(3) acceleration. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
+
+## Writing, philosophy, and structured notes
+
+- [lab-output-engineering](https://github.com/carlok/lab-output-engineering) — methods note on engineering lab-scale Lean output into usable libraries: porting openai/math's four exponentials closure (4,806 modules) to Mathlib v4.36 and deriving Diaz's modulus conjecture, with the note as markdown, TeX and PDF.
+- [focuswriter-macos](https://github.com/carlok/focuswriter-macos) — unofficial, universal (Apple Silicon + Intel) macOS DMGs of FocusWriter, built from unmodified upstream release tags by a packaging-only repository: ad-hoc signed, checksummed, with a build-provenance attestation and a weekly upstream-tag watch.
+- [WIP articles and book PDFs](/book/pdfs/) — generated PDFs for the current book and standalone articles.
 
 ## Infrastructure, security, and operational tools
 
@@ -116,9 +122,3 @@ permalink: /projects/
 - [llm-source-security-review](https://github.com/carlok/llm-source-security-review) — Codex skill and playbook for defensive source-code security reviews.
 - [slop-audit](https://github.com/carlok/slop-audit) — local multi-tool harness for AI-slop and formulaic prose: writing linters, descriptive stats and separate local AI-authorship signals, with no hosted detectors.
 - [they-live-agent](https://github.com/carlok/they-live-agent) — local AR-style field-agent scanner experiment inspired by visual overlays.
-
-## Writing, philosophy, and structured notes
-
-- [lab-output-engineering](https://github.com/carlok/lab-output-engineering) — methods note on engineering lab-scale Lean output into usable libraries: porting openai/math's four exponentials closure (4,806 modules) to Mathlib v4.36 and deriving Diaz's modulus conjecture, with the note as markdown, TeX and PDF.
-- [focuswriter-macos](https://github.com/carlok/focuswriter-macos) — unofficial, universal (Apple Silicon + Intel) macOS DMGs of FocusWriter, built from unmodified upstream release tags by a packaging-only repository: ad-hoc signed, checksummed, with a build-provenance attestation and a weekly upstream-tag watch.
-- [WIP articles and book PDFs](/book/pdfs/) — generated PDFs for the current book and standalone articles.
