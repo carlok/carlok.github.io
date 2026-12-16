@@ -1,0 +1,11 @@
+---
+title: "pacenotch: delta charts under each bar, a window that fits its rows, and Go 1.27.5 for four stdlib advisories"
+date: 2026-12-15
+tags: [tool, security]
+---
+
+[pacenotch](https://github.com/carlok/pacenotch) now draws a chart under each active bar, in both the full and the compact window: the delta of used minus pace over the current window, from its start to its reset, with the zero line as the pace, a faint stripe for the on-pace band, the area rising or falling in the bar's colours, and the "now" line under the bar's notch ([a555d22](https://github.com/carlok/pacenotch/commit/a555d22), [#17](https://github.com/carlok/pacenotch/pull/17)). The endpoint only returns current numbers, so the app now records them itself: `internal/history` keeps one line per window per fetch in `history.jsonl` beside the usage cache, at most 8 days, owner-only, deduplicated by fetch time, and nothing else from the response is stored. A Charts button in the footer, in the tray menu and as a Settings row toggles them; they start hidden and the choice is remembered.
+
+[#18](https://github.com/carlok/pacenotch/pull/18) made the window fit its content: heights had been fixed, so the compact view had 70 to 200 points of empty space. The window is now fitted when it first has data, when Compact or Charts is switched and when the number of rows or charts changes — unless the user resized it by hand — with spare height shared equally by the charts, strips at 40 points in the compact view (was 24) and 84 in the full one (was 56), and a test that nothing scrolls at the fitted size ([7038a13](https://github.com/carlok/pacenotch/commit/7038a13)).
+
+The same day's security round moved the `go` directive to 1.27.5, which fixes GO-2026-7052, -7051, -7049 and -7038 in `net/http`, `net/http/internal/http2` and `encoding/json` — in the toolchain rather than a module, so govulncheck's fix is the version `go.mod` names — and bumped `golang.org/x/net` to 0.64.0 and `x/text` to 0.44.0, clearing the last two module-level notes ([be0e6c0](https://github.com/carlok/pacenotch/commit/be0e6c0), [faa5ab7](https://github.com/carlok/pacenotch/commit/faa5ab7), [#16](https://github.com/carlok/pacenotch/pull/16)).

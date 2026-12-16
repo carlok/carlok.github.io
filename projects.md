@@ -31,6 +31,8 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp) — OpenAI's strong four exponentials proof (openai/math 0a7d702) ported to Lean/Mathlib v4.36.0, with the one-file bridge that turns it into a proof of Diaz's modulus conjecture on the standard axioms, and the kernel verdicts for the full export.
+- [etp-conjunctions](https://github.com/carlok/etp-conjunctions) — census of what pairs of ETP laws imply together on magmas of order at most 4: law vectors from a 4.3-billion-table GPU sweep, 4.4 million strongest guesses, prover results, countermodels and the open cases.
 - [arxiv-snapshot](https://github.com/carlok/arxiv-snapshot) — rolling 21-day snapshot of arXiv metadata for math and cs as one gzipped JSONL file plus a manifest with the entry count, the id range, the sets covered and the SHA-256 of the data file.
 - [duet](https://github.com/carlok/duet) — open-ended search over small theories in two binary operations for synergy: laws a theory implies but no single law of it does, every claim checked by finite-model search and theorem provers, with a funnel that separates rediscovery from novelty.
 - [moebius-symmetry-curves-lean](https://github.com/carlok/moebius-symmetry-curves-lean) — which finite groups are the full symmetry group of a real curve of bidegree (n,n) on the quadric ellipsoid, and how large that group can be: a draft note with containerised certificates and dimension counts, and a Lean 4 formalization that proves the 4n bound, the sharpness family and the counting theorem milestone by milestone.
@@ -117,5 +119,6 @@ permalink: /projects/
 
 ## Writing, philosophy, and structured notes
 
+- [lab-output-engineering](https://github.com/carlok/lab-output-engineering) — methods note on engineering lab-scale Lean output into usable libraries: porting openai/math's four exponentials closure (4,806 modules) to Mathlib v4.36 and deriving Diaz's modulus conjecture, with the note as markdown, TeX and PDF.
 - [focuswriter-macos](https://github.com/carlok/focuswriter-macos) — unofficial, universal (Apple Silicon + Intel) macOS DMGs of FocusWriter, built from unmodified upstream release tags by a packaging-only repository: ad-hoc signed, checksummed, with a build-provenance attestation and a weekly upstream-tag watch.
 - [WIP articles and book PDFs](/book/pdfs/) — generated PDFs for the current book and standalone articles.

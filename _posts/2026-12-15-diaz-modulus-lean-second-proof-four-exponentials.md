@@ -1,0 +1,9 @@
+---
+title: "diaz-modulus-lean: a second proof of Diaz's conjecture, through the strong four exponentials theorem on Lean v4.36"
+date: 2026-12-15
+tags: [math, lean4]
+---
+
+[diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) now carries a second proof of Diaz's conjecture beside [the one through Schanuel](/blog/2026/12/13/diaz-modulus-lean-consequences-of-schanuel/). [`docs/after-four-exponentials.md`](https://github.com/carlok/diaz-modulus-lean/blob/master/docs/after-four-exponentials.md) and the README banner record that OpenAI's proof in openai/math also contains the strong four exponentials theorem; ported to Lean v4.36.0 in [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp), its 4,806 modules plug into `Diaz.diaz_of_sfe` and `OAIDiazBridge.diazModulusConjecture` closes the conjecture on the same three standard axioms ([35aacd9](https://github.com/carlok/diaz-modulus-lean/commit/35aacd9), [openai-math-v436-four-exp 8e26fe2](https://github.com/carlok/openai-math-v436-four-exp/commit/8e26fe2)).
+
+The second route is the shorter of the two: about 4,800 of OpenAI's modules instead of about 6,000, and the statement it needs, strong four exponentials, is a consequence of Schanuel's conjecture rather than all of it. The port touched 441 files, and the statement files at the top of the chain are unchanged. The next morning's commit recorded the kernel verdicts for this route — con-leche and con-ron accept the whole 952,366-declaration export, lean4lean and `leanchecker --paranoid` stop or run out of memory rather than reject, and con-leche master accepts the original line at `IsSlice.homeo` ([dbf4879](https://github.com/carlok/diaz-modulus-lean/commit/dbf4879)). As with Schanuel, this checks the Lean proof and does not review OpenAI's mathematics.
