@@ -45,6 +45,7 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [exp-dust](https://github.com/carlok/exp-dust) — the fixed point of exp lies in two dense sets of transcendental numbers: its Möbius orbit, where any two points are algebraically dependent, and the periodic points of exp, algebraically independent with π under Schanuel; Lean 4 results, a three-page note and a browser explorer.
 - [magma-1518-obstruction-lean](https://github.com/carlok/magma-1518-obstruction-lean) — Lean 4 on ETP law 1518: one-generated (1518+3862)-magmas are trivial or the Z/3 shift, and constant-coefficient magma cohomology cannot refute 1518 ⇒ 47/614/817/3862.
 - [curve-symmetry-lean](https://github.com/carlok/curve-symmetry-lean) — the note *Sharp symmetry bounds for real algebraic curves* (PDF and TeX) with a Lean 4 port that checks every theorem, lemma and remark of it: an irreducible, non-circular real plane curve of degree d has at most max(d, 2d−4) rotations and at most 2d Euclidean symmetries, both sharp in every degree, plus the d ≥ 5 classification of the extremal family and its exact ambient Möbius groups.
 - [moebius-symmetry-curves-lean](https://github.com/carlok/moebius-symmetry-curves-lean) — which finite groups are the full symmetry group of a real curve of bidegree (n,n) on the quadric ellipsoid, and how large that group can be: a draft note with containerised certificates and dimension counts, and a Lean 4 formalization that proves the 4n bound, the sharpness family and the counting theorem milestone by milestone.
