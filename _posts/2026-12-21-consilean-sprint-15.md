@@ -1,0 +1,9 @@
+---
+title: "consilean Sprint 15: no random link passes theorem evidence, and 329 clean links are tagged inside Mathlib's own files"
+date: 2026-12-21
+tags: [lean4, research]
+---
+
+[consilean](https://github.com/carlok/consilean) ran [Sprint 15](https://github.com/carlok/consilean/blob/main/docs/sprint-15.md) on the pre-registered H14, H15 and H16 amendments of 20 December: H14, theorems as evidence for a `to_dual` link, held by the bound that was written down when its run ran long — none of the 258 random links is supported, where the prediction allowed 12, while 67 of the 340 clean links and 52 of the 218 doubtful ones are ([75e5be7](https://github.com/carlok/consilean/commit/75e5be7), [712f84b](https://github.com/carlok/consilean/commit/712f84b)). H15, the links applied inside Mathlib's own files and built, missed its recall prediction at 0.84 against 0.90 and held its second at 0.96; the 37 tags it took back are the ones on classes declared in `CategoryTheory/Limits/Creates.lean`, imported by more than a thousand files ([1e59101](https://github.com/carlok/consilean/commit/1e59101)).
+
+H16 dropped that limit: all 137 added tags and 70 replacements survive, and Mathlib builds with 329 of the 340 clean links tagged in its own files and 208 hand-written theorems made by `to_dual` instead, the last state saved as a 109-file patch. The second run was repeated from the surviving changes after its first version left out 89 links and broke 28 replacements, and `to_dual`'s author has an [open-pairs list](https://github.com/carlok/consilean/blob/main/docs/generated/open-pairs.md) by section, checked against Mathlib's master, with order theory and category theory apart ([ba5863e](https://github.com/carlok/consilean/commit/ba5863e), [fd38651](https://github.com/carlok/consilean/commit/fd38651)). No person has reviewed any of the lists, the write-up says.

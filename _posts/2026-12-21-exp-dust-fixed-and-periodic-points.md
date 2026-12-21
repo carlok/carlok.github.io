@@ -1,0 +1,9 @@
+---
+title: "exp-dust: fixed and periodic points of λw + Q(e^w) are algebraically independent with π under Schanuel, and Marker's Theorem 3.3 is the fixed-point case without π"
+date: 2026-12-21
+tags: [lean4, math]
+---
+
+[exp-dust](https://github.com/carlok/exp-dust) settled the fixed-point question left open in `research/DUST.md`: under Schanuel, for algebraic λ ≠ 1 and non-constant Q with algebraic coefficients, distinct non-zero fixed points of λw + Q(e^w) are ℚ-linearly independent with 2πi and so algebraically independent with π, while at λ = 1 the relations are the multiplicative ones among the roots of Q ([e0bf459](https://github.com/carlok/exp-dust/commit/e0bf459)). The project credits Marker 2006, Theorem 3.3, for the independence without π and 2πi, since `(1 − λ)X − Q(Y)` is primitive when λ ≠ 1, and says what it adds: π and 2πi, the case λ = 1, a different proof and Lean ([64996d2](https://github.com/carlok/exp-dust/commit/64996d2)). The periodic case followed in the same day: a finite family of non-zero periodic points closed under the map, each of period n with λ^n ≠ 1, is ℚ-linearly independent with 2πi, which settles points of period at most 2 for λ ≠ ±1 and all of them when λ is not a root of unity ([eb4e488](https://github.com/carlok/exp-dust/commit/eb4e488)).
+
+Two blind referees found the proof correct and the statements faithful, and their notes folded in by-products: neither π nor 2πi is a non-zero periodic point ([cba6c68](https://github.com/carlok/exp-dust/commit/cba6c68)). `ExpDust/Periodic.lean` and `ExpDust/FixedPoints.lean` are in the audit at 54 of 54 declarations on `propext`, `Classical.choice` and `Quot.sound`, the paper gains Theorem t:per with the D'Aquino–Fornasiero–Terzo citation, and `research/FIXED.md` now carries Krapp 2015 and Pellarin 2017 ([b6e59ec](https://github.com/carlok/exp-dust/commit/b6e59ec)).
