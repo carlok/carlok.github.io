@@ -29,13 +29,25 @@ permalink: /projects/
   <a class="tab" href="/cv/">cv.sh</a>
 </div>
 
+## Agents, automation, and review workflows
+
+- [lean-proof-guard](https://github.com/carlok/lean-proof-guard) — the checks a project needs when its Lean proofs are written by agents nobody reads line by line: a per-file gate that compares a proof against a frozen statement, and a whole-library environment audit, comparator run and clean kernel replay from one toml and one reusable workflow.
+- [roundstorm](https://github.com/carlok/roundstorm) — local-first app where persistent, heterogeneous AI researchers deliberate for a set number of rounds on a hard question; macOS, Linux and Windows.
+- [alien-hunt](https://github.com/carlok/alien-hunt) — samples the defects a plain LLM review of a repository does not report, adapting The Alien Space of Science to code: candidates from the library's own sources, sinks and invariants, ranked by a model's coherence rating and by embedding distance from what the reviews already said, confirmed only when a reproducer imports the library, calls the function and exits 0 inside a sandbox.
+- [topshift-trend](https://github.com/carlok/topshift-trend) — Telegram bot that watches new entries in GitHub monthly trending repositories.
+- [caciarabot](https://github.com/carlok/caciarabot) — Italian-first, self-hosted reactive Telegram group bot.
+- [llm-source-security-review](https://github.com/carlok/llm-source-security-review) — Codex skill and playbook for defensive source-code security reviews.
+- [slop-audit](https://github.com/carlok/slop-audit) — local multi-tool harness for AI-slop and formulaic prose: writing linters, descriptive stats and separate local AI-authorship signals, with no hosted detectors.
+- [they-live-agent](https://github.com/carlok/they-live-agent) — local AR-style field-agent scanner experiment inspired by visual overlays.
+
 ## Math, computation, and formal experiments
 
 - [quantum-walk-unconditional](https://github.com/carlok/quantum-walk-unconditional) — Lean 4: for n ≥ 5 the quantum walk on the cycle C_n has no uniform mixing, joining R. Balani's conditional proof to OpenAI's proof of Schanuel's conjecture.
-- [exponential-escape-speed](https://github.com/carlok/exponential-escape-speed) — how fast the singular value of λe^z must escape to infinity for the map to be recurrent, non-recurrent or ergodic: a paper written by Claude (AI), with its main theorems proved in Lean 4.
-- [oeis](https://github.com/carlok/oeis) — sequences computed for the OEIS with the code, data and proofs behind each one: the entry as drafted, the programs that produced the terms, their raw output, a write-up, and where AI assistance was used, what it was used for and how the result was checked.
 - [prove2me-logs](https://github.com/carlok/prove2me-logs) — working log of Prove2Me formalization activity: per-mission entries with theorem uuids, Lean environments, and what remains open; a record of the work, not an archive of the proofs.
+- [exponential-escape-speed](https://github.com/carlok/exponential-escape-speed) — how fast the singular value of λe^z must escape to infinity for the map to be recurrent, non-recurrent or ergodic: a paper written by Claude (AI), with its main theorems proved in Lean 4.
+- [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp) — OpenAI's strong four exponentials proof (openai/math 0a7d702) ported to Lean/Mathlib v4.36.0, with the one-file bridge that turns it into a proof of Diaz's modulus conjecture on the standard axioms, and the kernel verdicts for the full export.
 - [duet](https://github.com/carlok/duet) — open-ended search over small theories in two binary operations for synergy: laws a theory implies but no single law of it does, every claim checked by finite-model search and theorem provers, with a funnel that separates rediscovery from novelty.
+- [oeis](https://github.com/carlok/oeis) — sequences computed for the OEIS with the code, data and proofs behind each one: the entry as drafted, the programs that produced the terms, their raw output, a write-up, and where AI assistance was used, what it was used for and how the result was checked.
 - [quadratula](https://github.com/carlok/quadratula) — how much of Le Floch's implication semilattice of Schröder's 990 quasigroup laws small quasigroups already witness: exhaustive enumeration to order 6, exact results to order 9, a provably optimal 17-quasigroup cover, and a generated report with independent checks.
 - [LeanFrontier](https://github.com/carlok/LeanFrontier) — open Lean 4 library of machine-generated, kernel-verified mathematics on Mathlib.
 - [exp-dust](https://github.com/carlok/exp-dust) — the fixed point of exp lies in two dense sets of transcendental numbers: its Möbius orbit, where any two points are algebraically dependent, and the periodic points of exp, algebraically independent with π under Schanuel; Lean 4 results, a three-page note and a browser explorer.
@@ -47,7 +59,6 @@ permalink: /projects/
 - [arxiv-snapshot](https://github.com/carlok/arxiv-snapshot) — rolling 21-day snapshot of arXiv metadata for math and cs as one gzipped JSONL file plus a manifest with the entry count, the id range, the sets covered and the SHA-256 of the data file.
 - [magma-1518-obstruction-lean](https://github.com/carlok/magma-1518-obstruction-lean) — Lean 4 on ETP law 1518: one-generated (1518+3862)-magmas are trivial or the Z/3 shift, and constant-coefficient magma cohomology cannot refute 1518 ⇒ 47/614/817/3862.
 - [moebius-symmetry-curves-lean](https://github.com/carlok/moebius-symmetry-curves-lean) — which finite groups are the full symmetry group of a real curve of bidegree (n,n) on the quadric ellipsoid, and how large that group can be: a draft note with containerised certificates and dimension counts, and a Lean 4 formalization that proves the 4n bound, the sharpness family and the counting theorem milestone by milestone.
-- [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp) — OpenAI's strong four exponentials proof (openai/math 0a7d702) ported to Lean/Mathlib v4.36.0, with the one-file bridge that turns it into a proof of Diaz's modulus conjecture on the standard axioms, and the kernel verdicts for the full export.
 - [etp-conjunctions](https://github.com/carlok/etp-conjunctions) — census of what pairs of ETP laws imply together on magmas of order at most 4: law vectors from a 4.3-billion-table GPU sweep, 4.4 million strongest guesses, prover results, countermodels and the open cases.
 - [six-exponentials-lean](https://github.com/carlok/six-exponentials-lean) — the six exponentials theorem of Lang and Ramachandra in Lean 4, extracted from diaz-modulus-lean as a self-contained submission and registered with Palomar as PALOMAR-2026-11-22-000020.
 - [baker-linear-forms-lean](https://github.com/carlok/baker-linear-forms-lean) — Baker's theorem on linear forms in logarithms (1966) in Lean 4, in its qualitative form with a constant term and no lower bound: thirty-five modules extracted from diaz-modulus-lean, proved by the Bertrand–Masser route through the Schneider–Lang criterion, prepared as a Palomar submission.
@@ -75,17 +86,6 @@ permalink: /projects/
 - [unused-assumptions](https://github.com/carlok/unused-assumptions) — Mathlib theorems whose stated typeclass setting is stronger than their proof needs; machine-found one-binder weakenings, each re-verified by the compiler at a pinned Mathlib revision.
 - [lean-corpus-density](https://github.com/carlok/lean-corpus-density) — dependency density in Lean 4 corpora, human and machine-generated, with evidence that machine mathematics accumulates. Reproducible from file headers.
 - [modular-zeta3-acceleration](https://github.com/carlok/modular-zeta3-acceleration) — SageMath pipeline for Apéry-type zeta(3) acceleration. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
-
-## Agents, automation, and review workflows
-
-- [roundstorm](https://github.com/carlok/roundstorm) — local-first app where persistent, heterogeneous AI researchers deliberate for a set number of rounds on a hard question; macOS, Linux and Windows.
-- [lean-proof-guard](https://github.com/carlok/lean-proof-guard) — the checks a project needs when its Lean proofs are written by agents nobody reads line by line: a per-file gate that compares a proof against a frozen statement, and a whole-library environment audit, comparator run and clean kernel replay from one toml and one reusable workflow.
-- [alien-hunt](https://github.com/carlok/alien-hunt) — samples the defects a plain LLM review of a repository does not report, adapting The Alien Space of Science to code: candidates from the library's own sources, sinks and invariants, ranked by a model's coherence rating and by embedding distance from what the reviews already said, confirmed only when a reproducer imports the library, calls the function and exits 0 inside a sandbox.
-- [topshift-trend](https://github.com/carlok/topshift-trend) — Telegram bot that watches new entries in GitHub monthly trending repositories.
-- [caciarabot](https://github.com/carlok/caciarabot) — Italian-first, self-hosted reactive Telegram group bot.
-- [llm-source-security-review](https://github.com/carlok/llm-source-security-review) — Codex skill and playbook for defensive source-code security reviews.
-- [slop-audit](https://github.com/carlok/slop-audit) — local multi-tool harness for AI-slop and formulaic prose: writing linters, descriptive stats and separate local AI-authorship signals, with no hosted detectors.
-- [they-live-agent](https://github.com/carlok/they-live-agent) — local AR-style field-agent scanner experiment inspired by visual overlays.
 
 ## Visual and interactive systems
 
