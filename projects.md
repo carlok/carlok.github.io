@@ -42,6 +42,8 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [escaping-set-measure](https://github.com/carlok/escaping-set-measure) — measure of escaping sets of Zorich maps and sums of exponentials; paper written by Claude, main theorems proved in Lean 4.
+- [leaf-connectedness](https://github.com/carlok/leaf-connectedness) — how small a 3-leaf-connected graph that is not Hamilton-connected can be: lower bounds by proof, enumeration and certified SAT search.
 - [quantum-walk-unconditional](https://github.com/carlok/quantum-walk-unconditional) — Lean 4: for n ≥ 5 the quantum walk on the cycle C_n has no uniform mixing, joining R. Balani's conditional proof to OpenAI's proof of Schanuel's conjecture.
 - [prove2me-logs](https://github.com/carlok/prove2me-logs) — working log of Prove2Me formalization activity: per-mission entries with theorem uuids, Lean environments, and what remains open; a record of the work, not an archive of the proofs.
 - [exponential-escape-speed](https://github.com/carlok/exponential-escape-speed) — how fast the singular value of λe^z must escape to infinity for the map to be recurrent, non-recurrent or ergodic: a paper written by Claude (AI), with its main theorems proved in Lean 4.
@@ -108,6 +110,7 @@ permalink: /projects/
 
 ## Infrastructure, security, and operational tools
 
+- [logpipe](https://github.com/carlok/logpipe) — a fast Rust filter over large logs, then a language model that sees only a masked digest of what changed; work in progress.
 - [forgepulse](https://github.com/carlok/forgepulse) — self-hosted GitHub traffic-history analytics: Rust, Svelte, SQLite, and Podman.
 - [pacenotch](https://github.com/carlok/pacenotch) — Claude usage limits in the terminal, a tray icon and a window: a vertical notch on each bar marks where an even pace would leave you, so the fill says ahead-of-pace or room-to-spare at a glance.
 - [matrix-podman-stack](https://github.com/carlok/matrix-podman-stack) — private Matrix homeserver on rootless Podman: Synapse and Postgres, Element Web, an optional Telegram bridge, optional Prometheus/Grafana, NATS and Valkey as a bot bus, all bind-mounted under one `DATA_DIR` and publishing on `127.0.0.1` only, with the bot accounts driven by a `bots.yaml` file.
