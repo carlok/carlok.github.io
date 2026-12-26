@@ -31,6 +31,7 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [lean-janitor](https://github.com/carlok/lean-janitor) — checks Lean 4 statements before anybody proves them: compile errors, silently bound names, false small cases and contradictory hypotheses; CLI and GitHub workflow.
 - [leaf-connectedness](https://github.com/carlok/leaf-connectedness) — how small a 3-leaf-connected graph that is not Hamilton-connected can be: lower bounds by proof, enumeration and certified SAT search.
 - [consilean](https://github.com/carlok/consilean) — scores pairs of formal Lean statements by similarity and dependency-graph distance: similar-and-near pairs are duplicate candidates, similar-and-far pairs are candidate hidden connections, and the kernel decides whether a connection holds.
 - [escaping-set-measure](https://github.com/carlok/escaping-set-measure) — measure of escaping sets of Zorich maps and sums of exponentials; paper written by Claude, main theorems proved in Lean 4.
