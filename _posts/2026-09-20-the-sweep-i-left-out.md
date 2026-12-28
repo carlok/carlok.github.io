@@ -1,7 +1,7 @@
 ---
 title: "200 to 181: the sweep I had already written and left out"
 date: 2026-09-20
-tags: [lean4, math, research]
+tags: [human, lean4, math, research]
 ---
 
 The graded results for the SAIR Stage 2 challenge are in. My solver scored 181

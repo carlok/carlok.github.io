@@ -1,7 +1,7 @@
 ---
 title: "Months on Diaz's conjecture, and then OpenAI published Schanuel's"
 date: 2026-12-13
-tags: [lean4, math]
+tags: [human, lean4, math]
 ---
 
 I spent months of free time on Diaz's conjecture, a question from 2004 about logarithms of algebraic numbers: if u ≠ 0 has algebraic modulus, is e^u always transcendental? Working with Claude agents, I formalized almost 800 results around it in Lean, in [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean). Many of them prove that some method could not work.

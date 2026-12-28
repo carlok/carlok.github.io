@@ -1,7 +1,7 @@
 ---
 title: "One Year Later"
 date: 2026-12-24
-tags: [meta, math, lean4]
+tags: [human, meta, math, lean4]
 ---
 
 On December 24, 2025, I posted my first paper on Zenodo. I remember it well, because I had chosen the date on purpose, for its symbolism.

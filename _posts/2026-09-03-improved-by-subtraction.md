@@ -1,7 +1,7 @@
 ---
 title: "179 to 172 to 200: a Stage 2 solver that improved by subtraction"
 date: 2026-09-03
-tags: [lean4, math, research, project]
+tags: [human, lean4, math, research, project]
 ---
 
 [The release itself](https://carlok.github.io/) is already noted: parsimagma

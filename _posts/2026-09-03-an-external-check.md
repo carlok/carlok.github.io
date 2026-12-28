@@ -1,7 +1,7 @@
 ---
 title: "An external check: fifty pairs agreed, two numbers did not"
 date: 2026-09-03
-tags: [lean4, math, research]
+tags: [human, lean4, math, research]
 ---
 
 After [parsimagma](https://github.com/carlok/parsimagma) went public, someone

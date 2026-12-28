@@ -1,7 +1,7 @@
 ---
 title: "Registered at the fourth attempt"
 date: 2026-09-30
-tags: [lean4, math, research]
+tags: [human, lean4, math, research]
 ---
 
 On 29 November 2024 Terence Tao conjectured on the Lean Zulip that the only

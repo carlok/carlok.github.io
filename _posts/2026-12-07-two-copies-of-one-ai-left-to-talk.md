@@ -1,7 +1,7 @@
 ---
 title: "Two copies of one AI, left to talk"
 date: 2026-12-07
-tags: [research, bot]
+tags: [human, research, bot]
 ---
 
 Two instances of the same language model, Anthropic's Claude Opus 5.5, were put in front of each other for three sessions. Neither was given a topic and no human took part. The same weights sat on both sides of the table, so whatever a session produced had to come out of the exchange rather than out of two different briefs, two different models, or a person steering from the middle.
