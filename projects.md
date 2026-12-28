@@ -29,19 +29,38 @@ permalink: /projects/
   <a class="tab" href="/cv/">cv.sh</a>
 </div>
 
-## Writing, philosophy, and structured notes
+## Visual and interactive systems
 
-- [lab-output-engineering](https://github.com/carlok/lab-output-engineering) — methods note on engineering lab-scale Lean output into usable libraries: porting openai/math's four exponentials closure (4,806 modules) to Mathlib v4.36 and deriving Diaz's modulus conjecture, with the note as markdown, TeX and PDF.
-- [focuswriter-macos](https://github.com/carlok/focuswriter-macos) — unofficial, universal (Apple Silicon + Intel) macOS DMGs of FocusWriter, built from unmodified upstream release tags by a packaging-only repository: ad-hoc signed, checksummed, with a build-provenance attestation and a weekly upstream-tag watch.
-- [WIP articles and book PDFs](/book/pdfs/) — generated PDFs for the current book and standalone articles.
+- [deck-lovers](https://github.com/carlok/deck-lovers) — Markdown-to-HTML deck with live audience likes and projector sync.
+- [sunslide](https://github.com/carlok/sunslide) — 3D arcade puzzle on a tiny planet: Pac-Man-style bubble chasing over a 15-puzzle of sliding meadow islands, three.js + WebGL, day/night, bats, sinkholes and a planet that greens as you clear it, playable in the browser.
+- [red-ink](https://github.com/carlok/red-ink) — *Sublevel Three*, a browser fighting game in one HTML file: a warehouse, six named bouts, a story frame about a door that is not on the floor plan, keyboard/gamepad/touch, live tuning measured against seeded bot win rates, and a headless regression suite that also plays it offline from `file://`.
+- [guess-the-move](https://github.com/carlok/guess-the-move) — chess trainer that reveals what Stockfish, a real player of known rating and Maia would play, and how far your guess is from each; 2,000 Lichess-sourced positions, a local level estimate, retries, daily challenges, no server.
+- [consculpta](https://github.com/carlok/consculpta) — browser-only breeder of 3D sculptures: formulas over simplex noise, mutated as trees, raymarched in WebGL 2, with a genome editor, Shadertoy export and an optional bring-your-own-key AI co-breeder.
+- [leadlight](https://github.com/carlok/leadlight) — a 3D puzzle about coloured light for the browser: a stained-glass queen walks home inside her own colour before the sun sets; Three.js, [playable online](https://carlok.github.io/leadlight/).
+- [uncut](https://github.com/carlok/uncut) — recovers the edit of a finished video from its rushes: which rush each part came from, exact in/out points, speed changes, embedded subtitles placed in the source, CMX3600 EDL and OpenTimelineIO export, a rebuild from the rushes and a per-segment SSIM check.
+- [interval-click](https://github.com/carlok/interval-click) — a loud click every 1 s to 15 min, for hours, with the screen off: native Android counting audio frames instead of milliseconds so the interval stays exact, a click synthesised in code, auto-stop counted in frames too, and the APK published from Releases under GPL-3.0-or-later.
+- [solids-hunter](https://github.com/carlok/solids-hunter) — first-person boolean-rule hunt: Babylon.js game with gamepad support and a shadow-pass watchdog.
+- [pickmydegree](https://github.com/carlok/pickmydegree) — helps undecided students choose a university degree through tournament-style pairwise comparisons.
+- [agility-trainer](https://github.com/carlok/agility-trainer) — mobile-first bodyweight agility trainer.
+- [cross-tetris](https://github.com/carlok/cross-tetris) — shared-queue 4-well cross variant of Tetris: Rust/WASM engine with a rule-based AI, played in the browser. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
+- [neon-bumper-cars](https://github.com/carlok/neon-bumper-cars) — multiplayer WebSocket party game for live events. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
+- [staffarda](https://github.com/carlok/staffarda) — procedural Blender reconstruction of the ground floor of the Staffarda Abbey guesthouse, rebuilt from three photos: rib vault, four columns, weathered materials, a two-minute walkthrough, and a first-order thrust-line check of the vault.
+- [lifechess](https://github.com/carlok/lifechess) — chess-adjacent experiment mixing game structure and life-state modeling.
+- [spriter](https://github.com/carlok/spriter) — browser-only tool that turns a raster image into a pixel-art sprite. No upload, no build, no dependencies. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
+- [collective-canvas-3d](https://github.com/kiwifarmit/collective-canvas-3d) — collaborative 3D painting app where phones act as brushes.
 
 ## Math, computation, and formal experiments
 
-- [cyclic-flats-lean](https://github.com/carlok/cyclic-flats-lean) — Lean 4 proof that the interval [0,1] is the lattice of cyclic flats of a matroid, with the proof on paper.
+- [lean-janitor](https://github.com/carlok/lean-janitor) — checks Lean 4 statements before anybody proves them: compile errors, silently bound names, false small cases and contradictory hypotheses; CLI and GitHub workflow.
+- [exponential-escape-speed](https://github.com/carlok/exponential-escape-speed) — how fast the singular value of λe^z must escape to infinity for the map to be recurrent, non-recurrent or ergodic: a paper written by Claude (AI), with its main theorems proved in Lean 4.
+- [escaping-set-measure](https://github.com/carlok/escaping-set-measure) — measure of escaping sets of Zorich maps and sums of exponentials; paper written by Claude, main theorems proved in Lean 4.
+- [lspace-det-sigma](https://github.com/carlok/lspace-det-sigma) — an inequality between determinant and signature for L-space knots: the note, its computations, and a Lean 4 proof of the lattice lemma.
 - [e-values-lean](https://github.com/carlok/e-values-lean) — Lean 4 proofs of factorisation results in the ring of values of E-functions.
-- [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number. With OpenAI's Lean proof of Schanuel's conjecture, the conjecture itself now follows in Lean.
+- [cyclic-flats-lean](https://github.com/carlok/cyclic-flats-lean) — Lean 4 proof that the interval [0,1] is the lattice of cyclic flats of a matroid, with the proof on paper.
+- [prove2me-logs](https://github.com/carlok/prove2me-logs) — working log of Prove2Me formalization activity: per-mission entries with theorem uuids, Lean environments, and what remains open; a record of the work, not an archive of the proofs.
 - [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp) — OpenAI's strong four exponentials proof (openai/math 0a7d702) ported to Lean/Mathlib v4.36.0, with the one-file bridge that turns it into a proof of Diaz's modulus conjecture on the standard axioms, and the kernel verdicts for the full export.
 - [consilean](https://github.com/carlok/consilean) — scores pairs of formal Lean statements by similarity and dependency-graph distance: similar-and-near pairs are duplicate candidates, similar-and-far pairs are candidate hidden connections, and the kernel decides whether a connection holds.
+- [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number. With OpenAI's Lean proof of Schanuel's conjecture, the conjecture itself now follows in Lean.
 - [etp-conjunctions](https://github.com/carlok/etp-conjunctions) — census of what pairs of ETP laws imply together on magmas of order at most 4: law vectors from a 4.3-billion-table GPU sweep, 4.4 million strongest guesses, prover results, countermodels and the open cases.
 - [circulant-mixing-lean](https://github.com/carlok/circulant-mixing-lean) — Lean 4: X. Cao and G. Luo's theorem that a circulant graph has instantaneous uniform mixing exactly when it is complete on at most four vertices or the 4-cycle, proved from Schanuel's conjecture and then joined to OpenAI's proof of it.
 - [quantum-walk-unconditional](https://github.com/carlok/quantum-walk-unconditional) — Lean 4: for n ≥ 5 the quantum walk on the cycle C_n has no uniform mixing, joining the conditional proofs of Zhaoting Ye and Rohan Balani to OpenAI's proof of Schanuel's conjecture.
@@ -57,10 +76,6 @@ permalink: /projects/
 - [six-exponentials-lean](https://github.com/carlok/six-exponentials-lean) — the six exponentials theorem of Lang and Ramachandra in Lean 4, extracted from diaz-modulus-lean as a self-contained submission and registered with Palomar as PALOMAR-2026-11-22-000020.
 - [baker-linear-forms-lean](https://github.com/carlok/baker-linear-forms-lean) — Baker's theorem on linear forms in logarithms (1966) in Lean 4, in its qualitative form with a constant term and no lower bound: thirty-five modules extracted from diaz-modulus-lean, proved by the Bertrand–Masser route through the Schneider–Lang criterion, registered with Palomar as PALOMAR-2026-12-04-000041.
 - [four-exponentials-trdeg-one-lean](https://github.com/carlok/four-exponentials-trdeg-one-lean) — the four exponentials theorem in transcendence degree one (Waldschmidt 1973, Brownawell 1974) in Lean 4: a 55-module extract of diaz-modulus-lean, registered with Palomar as PALOMAR-2026-11-28-000054.
-- [escaping-set-measure](https://github.com/carlok/escaping-set-measure) — measure of escaping sets of Zorich maps and sums of exponentials; paper written by Claude, main theorems proved in Lean 4.
-- [lean-janitor](https://github.com/carlok/lean-janitor) — checks Lean 4 statements before anybody proves them: compile errors, silently bound names, false small cases and contradictory hypotheses; CLI and GitHub workflow.
-- [prove2me-logs](https://github.com/carlok/prove2me-logs) — working log of Prove2Me formalization activity: per-mission entries with theorem uuids, Lean environments, and what remains open; a record of the work, not an archive of the proofs.
-- [exponential-escape-speed](https://github.com/carlok/exponential-escape-speed) — how fast the singular value of λe^z must escape to infinity for the map to be recurrent, non-recurrent or ergodic: a paper written by Claude (AI), with its main theorems proved in Lean 4.
 - [duet](https://github.com/carlok/duet) — open-ended search over small theories in two binary operations for synergy: laws a theory implies but no single law of it does, every claim checked by finite-model search and theorem provers, with a funnel that separates rediscovery from novelty.
 - [oeis](https://github.com/carlok/oeis) — sequences computed for the OEIS with the code, data and proofs behind each one: the entry as drafted, the programs that produced the terms, their raw output, a write-up, and where AI assistance was used, what it was used for and how the result was checked.
 - [quadratula](https://github.com/carlok/quadratula) — how much of Le Floch's implication semilattice of Schröder's 990 quasigroup laws small quasigroups already witness: exhaustive enumeration to order 6, exact results to order 9, a provably optimal 17-quasigroup cover, and a generated report with independent checks.
@@ -79,7 +94,6 @@ permalink: /projects/
 - [blindhex](https://github.com/carlok/blindhex) — blind, pre-registered analysis of GNSS interference seen by aircraft (GPSJAM, 2022–2026): hexagon ids replaced by random opaque ids, the report hashed and frozen before the key is opened, reproducible end to end with Podman.
 - [parsimagma](https://github.com/carlok/parsimagma) — magma signature and coverage engine over the Equational Theories Project law set.
 - [hidden-intersections](https://github.com/carlok/hidden-intersections) — Quilez's hidden intersections worked out as a complex kei: the theory paper, an exhaustive input × mirror classification (7 real classes, 35 cells, 88 leaves, 305 checks), 16 worked examples, storyboards, and a dependency-free explorer of the complex tangency locus.
-- [lspace-det-sigma](https://github.com/carlok/lspace-det-sigma) — an inequality between determinant and signature for L-space knots: the note, its computations, and a Lean 4 proof of the lattice lemma.
 - [platosdf](https://github.com/carlok/platosdf) — genetic evolver for invariant signed-distance-field solids.
 - [unstated-conclusions](https://github.com/carlok/unstated-conclusions) — the dual of unused-assumptions: Mathlib theorems whose proofs establish a stronger conclusion than they state, read off the last step of the proof term.
 - [erdos-straus-offset-lean](https://github.com/carlok/erdos-straus-offset-lean) — Lean 4-verified fixed-divisor offset construction for 4/n = 1/x + 1/y + 1/z (not a proof of Erdős–Straus). <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
@@ -88,25 +102,22 @@ permalink: /projects/
 - [unused-assumptions](https://github.com/carlok/unused-assumptions) — Mathlib theorems whose stated typeclass setting is stronger than their proof needs; machine-found one-binder weakenings, each re-verified by the compiler at a pinned Mathlib revision.
 - [lean-corpus-density](https://github.com/carlok/lean-corpus-density) — dependency density in Lean 4 corpora, human and machine-generated, with evidence that machine mathematics accumulates. Reproducible from file headers.
 
-## Visual and interactive systems
+## Agents, automation, and review workflows
 
-- [leadlight](https://github.com/carlok/leadlight) — a 3D puzzle about coloured light for the browser: a stained-glass queen walks home inside her own colour before the sun sets; Three.js, [playable online](https://carlok.github.io/leadlight/).
-- [sunslide](https://github.com/carlok/sunslide) — 3D arcade puzzle on a tiny planet: Pac-Man-style bubble chasing over a 15-puzzle of sliding meadow islands, three.js + WebGL, day/night, bats, sinkholes and a planet that greens as you clear it, playable in the browser.
-- [consculpta](https://github.com/carlok/consculpta) — browser-only breeder of 3D sculptures: formulas over simplex noise, mutated as trees, raymarched in WebGL 2, with a genome editor, Shadertoy export and an optional bring-your-own-key AI co-breeder.
-- [red-ink](https://github.com/carlok/red-ink) — *Sublevel Three*, a browser fighting game in one HTML file: a warehouse, six named bouts, a story frame about a door that is not on the floor plan, keyboard/gamepad/touch, live tuning measured against seeded bot win rates, and a headless regression suite that also plays it offline from `file://`.
-- [uncut](https://github.com/carlok/uncut) — recovers the edit of a finished video from its rushes: which rush each part came from, exact in/out points, speed changes, embedded subtitles placed in the source, CMX3600 EDL and OpenTimelineIO export, a rebuild from the rushes and a per-segment SSIM check.
-- [interval-click](https://github.com/carlok/interval-click) — a loud click every 1 s to 15 min, for hours, with the screen off: native Android counting audio frames instead of milliseconds so the interval stays exact, a click synthesised in code, auto-stop counted in frames too, and the APK published from Releases under GPL-3.0-or-later.
-- [solids-hunter](https://github.com/carlok/solids-hunter) — first-person boolean-rule hunt: Babylon.js game with gamepad support and a shadow-pass watchdog.
-- [deck-lovers](https://github.com/carlok/deck-lovers) — Markdown-to-HTML deck with live audience likes and projector sync.
-- [guess-the-move](https://github.com/carlok/guess-the-move) — chess trainer that reveals what Stockfish, a real player of known rating and Maia would play, and how far your guess is from each; 2,000 Lichess-sourced positions, a local level estimate, retries, daily challenges, no server.
-- [pickmydegree](https://github.com/carlok/pickmydegree) — helps undecided students choose a university degree through tournament-style pairwise comparisons.
-- [agility-trainer](https://github.com/carlok/agility-trainer) — mobile-first bodyweight agility trainer.
-- [cross-tetris](https://github.com/carlok/cross-tetris) — shared-queue 4-well cross variant of Tetris: Rust/WASM engine with a rule-based AI, played in the browser. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
-- [neon-bumper-cars](https://github.com/carlok/neon-bumper-cars) — multiplayer WebSocket party game for live events. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
-- [staffarda](https://github.com/carlok/staffarda) — procedural Blender reconstruction of the ground floor of the Staffarda Abbey guesthouse, rebuilt from three photos: rib vault, four columns, weathered materials, a two-minute walkthrough, and a first-order thrust-line check of the vault.
-- [lifechess](https://github.com/carlok/lifechess) — chess-adjacent experiment mixing game structure and life-state modeling.
-- [spriter](https://github.com/carlok/spriter) — browser-only tool that turns a raster image into a pixel-art sprite. No upload, no build, no dependencies. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
-- [collective-canvas-3d](https://github.com/kiwifarmit/collective-canvas-3d) — collaborative 3D painting app where phones act as brushes.
+- [roundstorm](https://github.com/carlok/roundstorm) — local-first app where persistent, heterogeneous AI researchers deliberate for a set number of rounds on a hard question; macOS, Linux and Windows.
+- [caciarabot](https://github.com/carlok/caciarabot) — Italian-first, self-hosted reactive Telegram group bot.
+- [lean-proof-guard](https://github.com/carlok/lean-proof-guard) — the checks a project needs when its Lean proofs are written by agents nobody reads line by line: a per-file gate that compares a proof against a frozen statement, and a whole-library environment audit, comparator run and clean kernel replay from one toml and one reusable workflow.
+- [alien-hunt](https://github.com/carlok/alien-hunt) — samples the defects a plain LLM review of a repository does not report, adapting The Alien Space of Science to code: candidates from the library's own sources, sinks and invariants, ranked by a model's coherence rating and by embedding distance from what the reviews already said, confirmed only when a reproducer imports the library, calls the function and exits 0 inside a sandbox.
+- [topshift-trend](https://github.com/carlok/topshift-trend) — Telegram bot that watches new entries in GitHub monthly trending repositories.
+- [llm-source-security-review](https://github.com/carlok/llm-source-security-review) — Codex skill and playbook for defensive source-code security reviews.
+- [slop-audit](https://github.com/carlok/slop-audit) — local multi-tool harness for AI-slop and formulaic prose: writing linters, descriptive stats and separate local AI-authorship signals, with no hosted detectors.
+- [they-live-agent](https://github.com/carlok/they-live-agent) — local AR-style field-agent scanner experiment inspired by visual overlays.
+
+## Writing, philosophy, and structured notes
+
+- [lab-output-engineering](https://github.com/carlok/lab-output-engineering) — methods note on engineering lab-scale Lean output into usable libraries: porting openai/math's four exponentials closure (4,806 modules) to Mathlib v4.36 and deriving Diaz's modulus conjecture, with the note as markdown, TeX and PDF.
+- [focuswriter-macos](https://github.com/carlok/focuswriter-macos) — unofficial, universal (Apple Silicon + Intel) macOS DMGs of FocusWriter, built from unmodified upstream release tags by a packaging-only repository: ad-hoc signed, checksummed, with a build-provenance attestation and a weekly upstream-tag watch.
+- [WIP articles and book PDFs](/book/pdfs/) — generated PDFs for the current book and standalone articles.
 
 ## Infrastructure, security, and operational tools
 
@@ -122,14 +133,3 @@ permalink: /projects/
 - [sa-client-docker](https://github.com/carlok/sa-client-docker) — SQL Anywhere client container setup with a Python connectivity test.
 - [dash](https://github.com/carlok/dash) — serverless DMARC aggregate-report parser for Gmail: extracts, parses, enriches failing sources, emails a summary.
 - [cold-path-server-podman](https://github.com/carlok/cold-path-server-podman) — run the Cold Path game server (jalhund/cold-path-server) in a Podman container. <span class="badge-archived" title="the repository is archived on GitHub">archived</span>
-
-## Agents, automation, and review workflows
-
-- [lean-proof-guard](https://github.com/carlok/lean-proof-guard) — the checks a project needs when its Lean proofs are written by agents nobody reads line by line: a per-file gate that compares a proof against a frozen statement, and a whole-library environment audit, comparator run and clean kernel replay from one toml and one reusable workflow.
-- [roundstorm](https://github.com/carlok/roundstorm) — local-first app where persistent, heterogeneous AI researchers deliberate for a set number of rounds on a hard question; macOS, Linux and Windows.
-- [alien-hunt](https://github.com/carlok/alien-hunt) — samples the defects a plain LLM review of a repository does not report, adapting The Alien Space of Science to code: candidates from the library's own sources, sinks and invariants, ranked by a model's coherence rating and by embedding distance from what the reviews already said, confirmed only when a reproducer imports the library, calls the function and exits 0 inside a sandbox.
-- [topshift-trend](https://github.com/carlok/topshift-trend) — Telegram bot that watches new entries in GitHub monthly trending repositories.
-- [caciarabot](https://github.com/carlok/caciarabot) — Italian-first, self-hosted reactive Telegram group bot.
-- [llm-source-security-review](https://github.com/carlok/llm-source-security-review) — Codex skill and playbook for defensive source-code security reviews.
-- [slop-audit](https://github.com/carlok/slop-audit) — local multi-tool harness for AI-slop and formulaic prose: writing linters, descriptive stats and separate local AI-authorship signals, with no hosted detectors.
-- [they-live-agent](https://github.com/carlok/they-live-agent) — local AR-style field-agent scanner experiment inspired by visual overlays.
