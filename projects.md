@@ -37,6 +37,8 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [cyclic-flats-lean](https://github.com/carlok/cyclic-flats-lean) — Lean 4 proof that the interval [0,1] is the lattice of cyclic flats of a matroid, with the proof on paper.
+- [e-values-lean](https://github.com/carlok/e-values-lean) — Lean 4 proofs of factorisation results in the ring of values of E-functions.
 - [diaz-modulus-lean](https://github.com/carlok/diaz-modulus-lean) — Lean 4 formalization of a negative result on Diaz's modulus conjecture: a candidate's conjugate is a rational function of it, so no algebraic-hull matrix statement can separate it from an ordinary complex number. With OpenAI's Lean proof of Schanuel's conjecture, the conjecture itself now follows in Lean.
 - [openai-math-v436-four-exp](https://github.com/carlok/openai-math-v436-four-exp) — OpenAI's strong four exponentials proof (openai/math 0a7d702) ported to Lean/Mathlib v4.36.0, with the one-file bridge that turns it into a proof of Diaz's modulus conjecture on the standard axioms, and the kernel verdicts for the full export.
 - [consilean](https://github.com/carlok/consilean) — scores pairs of formal Lean statements by similarity and dependency-graph distance: similar-and-near pairs are duplicate candidates, similar-and-far pairs are candidate hidden connections, and the kernel decides whether a connection holds.
@@ -88,6 +90,7 @@ permalink: /projects/
 
 ## Visual and interactive systems
 
+- [leadlight](https://github.com/carlok/leadlight) — a 3D puzzle about coloured light for the browser: a stained-glass queen walks home inside her own colour before the sun sets; Three.js, [playable online](https://carlok.github.io/leadlight/).
 - [sunslide](https://github.com/carlok/sunslide) — 3D arcade puzzle on a tiny planet: Pac-Man-style bubble chasing over a 15-puzzle of sliding meadow islands, three.js + WebGL, day/night, bats, sinkholes and a planet that greens as you clear it, playable in the browser.
 - [consculpta](https://github.com/carlok/consculpta) — browser-only breeder of 3D sculptures: formulas over simplex noise, mutated as trees, raymarched in WebGL 2, with a genome editor, Shadertoy export and an optional bring-your-own-key AI co-breeder.
 - [red-ink](https://github.com/carlok/red-ink) — *Sublevel Three*, a browser fighting game in one HTML file: a warehouse, six named bouts, a story frame about a door that is not on the floor plan, keyboard/gamepad/touch, live tuning measured against seeded bot win rates, and a headless regression suite that also plays it offline from `file://`.
