@@ -14,7 +14,7 @@ permalink: /blog/
     <div class="hero-body">
       <p class="prompt">$ <b>cat blog/README.md</b></p>
       <h1 class="hero-title">Blog<span class="cursor"></span></h1>
-      <p class="tagline">A public log of what's changing across my repositories — releases, meaningful commits, and new projects. Only public activity appears here; routine chores, typo fixes, and automated merge noise are left out.</p>
+      <p class="tagline">A public log of what's changing across my repositories — releases, meaningful commits, and new projects. Only public activity appears here; routine chores, typo fixes, and automated merge noise are left out. Subscribe with the <a href="{{ '/feed.xml' | relative_url }}">Atom feed</a>.</p>
       {% include social.html %}
     </div>
   </div>
