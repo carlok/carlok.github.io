@@ -104,6 +104,7 @@ permalink: /projects/
 
 ## Infrastructure, security, and operational tools
 
+- [engine-ready](https://github.com/carlok/engine-ready) — checks a chess engine for the usual problems before its author asks a rating list to test it, and writes the request; on PyPI.
 - [matrix-podman-stack](https://github.com/carlok/matrix-podman-stack) — private Matrix homeserver on rootless Podman: Synapse and Postgres, Element Web, an optional Telegram bridge, optional Prometheus/Grafana, NATS and Valkey as a bot bus, all bind-mounted under one `DATA_DIR` and publishing on `127.0.0.1` only, with the bot accounts driven by a `bots.yaml` file.
 - [logpipe](https://github.com/carlok/logpipe) — a fast Rust filter over large logs, then a language model that sees only a masked digest of what changed; work in progress.
 - [forgepulse](https://github.com/carlok/forgepulse) — self-hosted GitHub traffic-history analytics: Rust, Svelte, SQLite, and Podman.
