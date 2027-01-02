@@ -31,6 +31,7 @@ permalink: /projects/
 
 ## Visual and interactive systems
 
+- [two-a-day](https://github.com/carlok/two-a-day) — a random full-body workout every morning and evening from the gear you have: offline Android app with a 3D athlete and one clock, no ads, no permissions.
 - [sunslide](https://github.com/carlok/sunslide) — 3D arcade puzzle on a tiny planet: Pac-Man-style bubble chasing over a 15-puzzle of sliding meadow islands, three.js + WebGL, day/night, bats, sinkholes and a planet that greens as you clear it, playable in the browser.
 - [deck-lovers](https://github.com/carlok/deck-lovers) — Markdown-to-HTML deck with live audience likes and projector sync.
 - [pickmydegree](https://github.com/carlok/pickmydegree) — helps undecided students choose a university degree through tournament-style pairwise comparisons.
@@ -67,6 +68,7 @@ permalink: /projects/
 
 ## Math, computation, and formal experiments
 
+- [regulator-relations-lean](https://github.com/carlok/regulator-relations-lean) — companion note to arXiv:2611.41051 on relations among regulators of number fields, with Lean 4 files and PARI/GP computations.
 - [cdclkit](https://github.com/carlok/cdclkit) — readable, self-checking CDCL SAT solver, preprocessor, and encoding library: every answer comes with a certificate (models re-checked, UNSAT backed by a DRAT proof an independent checker replays).
 - [leaf-connectedness](https://github.com/carlok/leaf-connectedness) — how small a 3-leaf-connected graph that is not Hamilton-connected can be: lower bounds by proof, enumeration and certified SAT search.
 - [escaping-set-measure](https://github.com/carlok/escaping-set-measure) — measure of escaping sets of Zorich maps and sums of exponentials; paper written by Claude, main theorems proved in Lean 4.
